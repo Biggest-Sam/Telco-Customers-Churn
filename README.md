@@ -75,13 +75,10 @@ Duplicate records were reviewed before any removal to avoid accidentally deletin
 The SeniorCitizen column originally contained numerical values:
 - 0 = No
 - 1 = Yes
-
+- Records were updated in the dataset
 
 <img width="792" height="211" alt="Screenshot 2026-11-29 102721" src="https://github.com/user-attachments/assets/32dae8f7-6a41-456a-8082-13c5cea8112b" />
 <img width="813" height="181" alt="Screenshot 2026-11-29 102759" src="https://github.com/user-attachments/assets/1bb6f5f1-808d-4887-8663-14813d6c87b2" />
-
-- Records were updated in the dataset
-
 
 <img width="782" height="369" alt="Screenshot 2026-11-29 103107" src="https://github.com/user-attachments/assets/50503e56-cc6a-43b5-b23e-7b405947120a" />
 <img width="805" height="141" alt="Screenshot 2026-11-29 103148" src="https://github.com/user-attachments/assets/92d4a867-a23f-412b-a7b2-14da30732e59" />
