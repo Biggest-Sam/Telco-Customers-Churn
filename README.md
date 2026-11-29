@@ -20,10 +20,6 @@ The dataset includes customer demographics, account details, subscribed services
 
 Kaggle: https://www.kaggle.com/datasets/blastchar/telco-customer-churn (IBM sample data, 7,043 rows, 21 columns)
 
-### Tools Used
-- Data Cleaning Tool: MySQL
-- Data Visualization Tool: Microsoft Excel
-- Project Hosting: GitHub
 
 ### Exploratory Data Analysis (EDA)
 Exploratory Data Analysis was performed to understand the structure, characteristics, and quality of the dataset before conducting further analysis.
