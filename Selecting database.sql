@@ -1,0 +1,2 @@
+-- Selecting database
+use telco;
