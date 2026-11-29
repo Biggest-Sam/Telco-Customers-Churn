@@ -3,7 +3,7 @@ A MySQL data analysis project involving data cleaning, demographic segmentation,
 <img width="1083" height="453" alt="Telco-Customer-Churn" src="https://github.com/user-attachments/assets/e2a2b44b-d2f8-4a5b-a0e8-480dd1052946" />
 
 ### Introduction
-Customer churn is a major challenge for businesses in the telecommunications industry. Losing customers can affect revenue, profitability, and long-term business growth.
+Customer churn is a major challenge for telecommunications businesses. Losing customers can affect revenue, profitability, and long-term business growth.
 This project focuses on analysing customer churn in a telecommunications company using MySQL for data cleaning, transformation, and exploratory data analysis (EDA) and Microsoft Excel for data visualization and dashboard development.
 The analysis explores customer demographics, account information, subscribed services, and monthly charges to identify patterns associated with customer attrition.
 The project concludes with an interactive, one-page Excel dashboard designed to communicate key findings and support data-driven business decisions.
@@ -15,7 +15,7 @@ The project concludes with an interactive, one-page Excel dashboard designed to 
 - Present key findings through an Excel dashboard.
 
 ### Data Source
-The project uses the Telco Customer Churn dataset, which contains customer information from Kaggle.
+The project uses the Telco Customer Churn dataset from Kaggle.
 The dataset includes customer demographics, account details, subscribed services, billing information, and churn status.
 
 Kaggle: https://www.kaggle.com/datasets/blastchar/telco-customer-churn (IBM sample data, 7,043 rows, 21 columns)
@@ -40,6 +40,10 @@ The initial investigation involved:
 ### Checking for Empty Rows and Missing Values
 - The dataset was checked for missing and blank values, particularly in the TotalCharges column.
 - The initial investigation identified 11 blank values in the TotalCharges column.
+<img width="799" height="199" alt="Screenshot 2026-11-29 101615" src="https://github.com/user-attachments/assets/b6bd344d-a808-49fd-8878-62c2a85c546a" />
+
+<img width="1056" height="202" alt="Screenshot 2026-11-29 101838" src="https://github.com/user-attachments/assets/e81d22ff-8d43-4c58-b214-e1899a148649" />
+
 
 ##### Handling missing values:
 
@@ -47,18 +51,16 @@ The affected records were investigated to understand why the values were missing
 The records had a tenure of zero months, indicating that the customers had not accumulated any service charges.
 Rather than deleting these customer records, the missing TotalCharges values were replaced with zero after verifying their tenure.
 This approach preserved valid customer records while ensuring the column could be used for numerical analysis.
+<img width="781" height="128" alt="Screenshot 2026-11-29 102012" src="https://github.com/user-attachments/assets/1fbdbbf5-3f32-4090-8368-3cdab91aba5e" />
 
 
 ### Checking for Duplicate Records
 Duplicate customer IDs were investigated to ensure that each customer was represented appropriately in the dataset.
 
-SQL query:
-SELECT
-    customerID,
-    COUNT(*) AS Duplicate_Count
-FROM telco_customer_churn
-GROUP BY customerID
-HAVING COUNT(*) > 1;
+<img width="795" height="222" alt="Screenshot 2026-11-29 102328" src="https://github.com/user-attachments/assets/ccb69a34-39fc-40d1-9e13-1a73a71b770d" />
+
+<img width="753" height="183" alt="Screenshot 2026-11-29 102352" src="https://github.com/user-attachments/assets/703476f2-c787-49c5-82d1-b5bc55d972be" />
+
 This query groups records by customer ID and identifies IDs appearing more than once.
 
 Duplicate records were reviewed before any removal to avoid accidentally deleting valid customer information.
@@ -72,10 +74,22 @@ Duplicate records were reviewed before any removal to avoid accidentally deletin
 - After handling the blank values, the column was converted into a decimal data type.
 - This conversion made it possible to perform numerical calculations and aggregate analysis on total customer charges.
 
+
 ### Converting SeniorCitizen from 0/1 to No/Yes
 The SeniorCitizen column originally contained numerical values:
 - 0 = No
 - 1 = Yes
+
+
+<img width="792" height="211" alt="Screenshot 2026-11-29 102721" src="https://github.com/user-attachments/assets/32dae8f7-6a41-456a-8082-13c5cea8112b" />
+<img width="813" height="181" alt="Screenshot 2026-11-29 102759" src="https://github.com/user-attachments/assets/1bb6f5f1-808d-4887-8663-14813d6c87b2" />
+
+- Records were updated in the dataset
+
+
+<img width="782" height="369" alt="Screenshot 2026-11-29 103107" src="https://github.com/user-attachments/assets/50503e56-cc6a-43b5-b23e-7b405947120a" />
+<img width="805" height="141" alt="Screenshot 2026-11-29 103148" src="https://github.com/user-attachments/assets/92d4a867-a23f-412b-a7b2-14da30732e59" />
+
 
 To improve readability during analysis and visualization, the values were converted into descriptive categories.
 
@@ -85,11 +99,13 @@ Customer tenure represents the number of months a customer has remained with the
 To understand customer retention across different stages of the customer lifecycle, a new column called TenureGroup was created.
 
 The customers were classified into three categories:
-Tenure Group	Duration
+Tenure Group Duration
 - Short	0–12 months
 - Intermediate	13–24 months
 - Long	25 months and above
-  
+<img width="791" height="301" alt="Screenshot 2026-11-29 103341" src="https://github.com/user-attachments/assets/4f673600-4405-4da4-be5f-7db84a25f51d" />
+
+
 This classification made it easier to investigate churn patterns across different customer tenure groups.
 
 ### Renaming Contract Values
@@ -99,52 +115,79 @@ The following changes were made:
 Original Value	Updated Value
 - Month-to-month	Monthly
 - One year	Annually
-- Two year	Biennially
+- Two years	Biennially
+<img width="807" height="339" alt="Screenshot 2026-11-29 103511" src="https://github.com/user-attachments/assets/c1927ea1-9ae0-4d30-a6e6-3458fe47b751" />
+<img width="813" height="110" alt="Screenshot 2026-11-29 103554" src="https://github.com/user-attachments/assets/c95c8673-7505-4f52-9aa4-a2701bc5acf9" />
 
 This transformation improved consistency and readability during customer segmentation and reporting.
 
 ### Analysing Customer Churn with SQL
 After cleaning and transforming the dataset, SQL was used to investigate customer churn patterns and identify factors associated with customer attrition.
 
-The analysis focused on five major areas.
+The analysis focused on four major areas.
 ##### 1. Overall Customer Churn Count and Churn Rate
 The first analysis established the overall number of customers who discontinued their services and calculated the percentage of customers who churned.
+
+<img width="796" height="360" alt="Screenshot 2026-11-29 104023" src="https://github.com/user-attachments/assets/eb8e1063-8d22-46b5-af8b-26783d9dd410" />
+<img width="816" height="152" alt="Screenshot 2026-11-29 104040" src="https://github.com/user-attachments/assets/3efb4eeb-b892-49ec-af37-baa9fbaeaaf1" />
+
 
 ##### 2. Churn by Demographics
 Customer demographics were analysed to investigate differences in churn behaviour across various customer groups.
 
 The following variables were examined:
 - Gender
-- Senior Citizen
-- Partner
-- Dependents
+<img width="810" height="478" alt="Screenshot 2026-11-29 104310" src="https://github.com/user-attachments/assets/e9a89522-50f6-451e-a66e-063dcc3c379b" />
 
-##### 3. Churn by Demographics
-Customer demographics were analysed to investigate differences in churn behaviour across various customer groups.
-
-The following variables were examined:
-- Gender
 - Senior Citizen
+<img width="817" height="507" alt="Screenshot 2026-11-29 104442" src="https://github.com/user-attachments/assets/5b1c5119-6d32-4c7c-a86c-f457720f2ec0" />
+
 - Partner
+<img width="896" height="518" alt="Screenshot 2026-11-29 104746" src="https://github.com/user-attachments/assets/cf3420de-ab20-47fe-a654-50f40a7a73e5" />
+   
 - Dependents
+<img width="902" height="500" alt="Screenshot 2026-11-29 105023" src="https://github.com/user-attachments/assets/8fd84556-be0f-4df9-b257-ba7fd980d93a" />
 
 The same analytical approach was applied to TenureGroup, PaperlessBilling, and PaymentMethod.
+<img width="899" height="506" alt="Screenshot 2026-11-29 105410" src="https://github.com/user-attachments/assets/ee7d1332-b121-4dd9-912b-232f9b918090" />
+
+<img width="903" height="526" alt="Screenshot 2026-11-29 105649" src="https://github.com/user-attachments/assets/5a2c1a4d-f77e-475f-b7c6-822b15d3c9c1" />
+
+<img width="904" height="524" alt="Screenshot 2026-11-29 105829" src="https://github.com/user-attachments/assets/41678d76-8c34-432a-8911-0302d767dd97" />
 
 Purpose: Identify account-related characteristics associated with customer attrition and understand their potential impact on customer retention.
 
-##### 4. Churn by Subscribed Services
+##### 3. Churn by Subscribed Services
 Customer subscriptions were analysed to investigate whether different service categories were associated with differences in customer churn.
 
 The following variables were examined:
 - Phone Service
-- Internet Service
-- Online Security
-- Tech Support
-- Streaming TV
-- Streaming Movies
+<img width="896" height="532" alt="Screenshot 2026-11-29 110159" src="https://github.com/user-attachments/assets/4c801e49-033a-49a5-a958-4711e9e4c67f" />
 
-##### 5. Average Monthly Charges: Churned vs Retained Customers
+
+- Internet Service
+  <img width="905" height="532" alt="Screenshot 2026-11-29 110417" src="https://github.com/user-attachments/assets/13cba767-83c9-45a2-9fd1-7e95a9d3e9c3" />
+
+
+- Online Security
+<img width="902" height="499" alt="Screenshot 2026-11-29 110629" src="https://github.com/user-attachments/assets/133570a6-7fd6-4ab9-a3b3-2948121fa94c" />
+
+  
+- Tech Support
+<img width="901" height="524" alt="Screenshot 2026-11-29 110828" src="https://github.com/user-attachments/assets/6befa041-5cff-4972-99c9-ac6e58b562f3" />
+
+
+- Streaming TV
+<img width="903" height="530" alt="Screenshot 2026-11-29 111011" src="https://github.com/user-attachments/assets/6d870ccb-4ce8-4ecc-98ca-ff4a02da7247" />
+
+
+- Streaming Movies
+<img width="895" height="537" alt="Screenshot 2026-11-29 111419" src="https://github.com/user-attachments/assets/b430a3a9-29a9-4b24-bd73-a2d414c25ea8" />
+
+
+##### 4. Average Monthly Charges: Churned vs Retained Customers
 This analysis compared the average monthly charges of customers who discontinued their services against those who remained with the company.
+<img width="903" height="413" alt="Screenshot 2026-11-29 111522" src="https://github.com/user-attachments/assets/49a87054-ff5e-4717-ae9f-23c0ceaa2f78" />
 
 Purpose: Determine whether average monthly charges differ between churned and retained customers and investigate the possible relationship between customer charges and attrition.
 
@@ -162,7 +205,7 @@ The exported files included:
 - Average monthly charges comparison.
 This process enabled the cleaned data and analytical results to be used for dashboard development.
 
-Data Visualization and Dashboard Development in Excel
+### Data Visualization and Dashboard Development in Excel
 Microsoft Excel was used to transform the SQL analysis results into meaningful visualizations.
 
 PivotTables and PivotCharts were created to summarize customer churn patterns and communicate key findings.
@@ -202,3 +245,11 @@ The Excel dashboard included:
 - Interactive filters and slicers, where applicable.
 
 Dashboard Objective: Present customer churn patterns in a clear and accessible format, making it easier to identify important trends and communicate findings to business stakeholders.
+
+### Tools and Technologies
+The following tools were used throughout the project:
+
+- MySQL: Data cleaning, transformation, querying, and analysis
+- SQL: Data manipulation, aggregation, and exploratory analysis
+- Microsoft Excel: Data visualization, PivotTables, PivotCharts, and dashboard development
+- GitHub: Project documentation, version control, and portfolio presentation
