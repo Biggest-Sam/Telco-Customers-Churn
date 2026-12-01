@@ -241,7 +241,10 @@ The Excel dashboard included:
 - Clear chart titles and labels.
 - Consistent formatting and an organized one-page layout.
 
-Dashboard Objective: Present customer churn patterns in a clear and accessible format, making it easier to identify important trends and communicate findings to business stakeholders.
+Dashboard Objective: Present customer churn patterns in a clear, accessible format to make it easier to identify key trends and communicate findings to business stakeholders.
+
+### The Dashboard (Telco Customer Churn)
+<img width="580" height="541" alt="Screenshot 2026-12-01 223800" src="https://github.com/user-attachments/assets/5232e4be-c159-42f9-bed1-f3a78abfeb41" />
 
 ### Tools and Technologies
 The following tools were used throughout the project:
@@ -250,3 +253,6 @@ The following tools were used throughout the project:
 - SQL: Data manipulation, aggregation, and exploratory analysis
 - Microsoft Excel: Data visualization, PivotTables, PivotCharts, and dashboard development
 - GitHub: Project documentation, version control, and portfolio presentation
+
+
+### Thank you
