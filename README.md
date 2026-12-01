@@ -214,6 +214,7 @@ The demographic section focused on:
 - Churn by Senior Citizen
 - Churn by Partner
 - Churn by Dependents
+<img width="682" height="484" alt="Screenshot 2026-12-01 223416" src="https://github.com/user-attachments/assets/412498ce-cba2-436d-9a1c-1ba62943904c" />
 
 ##### 2. Customer Account Dashboard
 The customer account section presented:
@@ -221,6 +222,8 @@ The customer account section presented:
 - Churn by Contract Type
 - Churn by Paperless Billing
 - Churn by Payment Method
+<img width="671" height="470" alt="Screenshot 2026-12-01 223437" src="https://github.com/user-attachments/assets/183875a2-68a9-4453-ba69-6e7d5e524ac7" />
+
 
 ##### 3. Services Dashboard
 The services section covered:
@@ -230,15 +233,14 @@ The services section covered:
 - Churn by Tech Support
 - Churn by Streaming TV
 - Churn by Streaming Movies
+<img width="666" height="595" alt="Screenshot 2026-12-01 223509" src="https://github.com/user-attachments/assets/06324592-c97f-4fc8-b112-026972aeef01" />
 
 ### Dashboard Features
 The Excel dashboard included:
 - KPI summaries for key customer churn metrics.
-- PivotTables for customer segmentation.
 - PivotCharts for visual comparison.
 - Clear chart titles and labels.
 - Consistent formatting and an organized one-page layout.
-- Interactive filters and slicers, where applicable.
 
 Dashboard Objective: Present customer churn patterns in a clear and accessible format, making it easier to identify important trends and communicate findings to business stakeholders.
 
