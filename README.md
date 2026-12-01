@@ -281,6 +281,17 @@ Dashboard Objective: Present customer churn patterns in a clear, accessible form
 | Demographics Dashboard | Senior Citizens & Customers Without Partners | **41.7%** | Senior citizens (41.7%), customers without partners (33.0%), and those without dependents (31.3%) record higher churn rates. Consider targeted retention offers for these customer groups. |
 | Monthly Revenue at Risk | Higher Monthly Charges Among Churned Customers | **$138,306** | Churned customers pay an average of $74.00 monthly (paid by the 1,869 Churned Customers), compared to $61.00 for retained customers. This represents $138,306 in monthly recurring revenue at risk. Investigate pricing concerns and develop targeted retention offers. |
 
+## Recommended Business Actions
+
+| **Area** | **Recommendation** | **Expected Business Impact** |
+|---|---|---|
+| Customer Onboarding | Introduce a structured 90-day onboarding programme with follow-up calls, welcome offers, and proactive support for new customers. | Reduce early-stage customer churn. |
+| Contract Retention | Offer discounts, loyalty benefits, or additional services to encourage monthly customers to upgrade to annual or biennial contracts. | Improve customer loyalty and revenue predictability. |
+| Payment Methods | Encourage electronic check users to adopt automatic credit card or bank transfer payments through convenient options and incentives. | Improve payment convenience and potentially reduce churn. |
+| Service Quality | Investigate Fiber Optic service complaints relating to connectivity, reliability, and pricing. | Improve customer satisfaction and service retention. |
+| Customer Support | Offer free trials or introductory discounts for Online Security and Tech Support services. | Increase service adoption and strengthen customer relationships. |
+| Targeted Retention | Develop personalized retention campaigns for senior citizens, customers without partners, and customers without dependents. | Address the needs of customer segments with higher observed churn rates. |
+| Billing Experience | Review the billing experience for paperless billing customers and investigate possible communication or payment issues. | Improve billing satisfaction and customer experience. |
 
 ### Tools and Technologies
 The following tools were used throughout the project:
