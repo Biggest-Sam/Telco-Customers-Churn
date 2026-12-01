@@ -215,7 +215,16 @@ The demographic section focused on:
 - Churn by Dependents
 <img width="682" height="484" alt="Screenshot 2026-12-01 223416" src="https://github.com/user-attachments/assets/412498ce-cba2-436d-9a1c-1ba62943904c" />
 
-##### 2. Customer Account Dashboard
+##### Key Demographic Insights
+
+| **Demographic Segment** | **Churn Rate** | **Key Finding & Retention Implication** |
+|---|---:|---|
+| Senior Citizens (Yes) | **41.68%** | Senior citizens have a churn rate of 41.68%, compared to 23.61% for non-seniors, making them the demographic group with the highest churn rate. |
+| Customers Without Partner | **32.96%** | Customers without a partner churn more than those with a partner (32.96% vs. 19.66%). |
+| Customers Without Dependents | **31.28%** | Customers without dependents have a higher churn rate than those with dependents (31.28% vs. 15.45%). |
+| Gender (Female vs. Male) | **26.92%** | Churn is nearly identical across genders (Female: 26.92% vs. Male: 26.16%), suggesting gender is not a major differentiating factor. |
+
+#### 2. Customer Account Dashboard
 The customer account section presented:
 - Churn by Tenure Group
 - Churn by Contract Type
@@ -223,8 +232,16 @@ The customer account section presented:
 - Churn by Payment Method
 <img width="671" height="470" alt="Screenshot 2026-12-01 223437" src="https://github.com/user-attachments/assets/183875a2-68a9-4453-ba69-6e7d5e524ac7" />
 
+##### Key Account & Billing Insights
 
-##### 3. Services Dashboard
+| **Account Dimension** | **Churn Rate** | **Key Finding & Retention Implication** |
+|---|---:|---|
+| Tenure Group (Short) | **47.00%** | Short-tenure customers have a churn rate of 47%, compared to 14% among long-tenure customers. Strengthen onboarding and early customer engagement to improve retention. |
+| Payment Method (Electronic Check) | **45.00%** | Electronic check users have a churn rate of 45%, compared to 15% for automatic credit card users. Encourage convenient automatic payment options. |
+| Contract Type (Monthly) | **43.00%** | Monthly contract customers have a churn rate of 43%, compared to 11% for annual contracts and 3% for biennial contracts. Encourage longer-term contracts through attractive incentives. |
+| Paperless Billing (Yes) | **34.00%** | Customers using paperless billing have a churn rate of 34%, compared to 16% among customers using paper billing. Investigate whether billing experience or other customer characteristics contribute to this difference. |
+
+#### 3. Services Dashboard
 The services section covered:
 - Churn by Phone Service
 - Churn by Internet Service
@@ -233,6 +250,15 @@ The services section covered:
 - Churn by Streaming TV
 - Churn by Streaming Movies
 <img width="666" height="595" alt="Screenshot 2026-12-01 223509" src="https://github.com/user-attachments/assets/06324592-c97f-4fc8-b112-026972aeef01" />
+##### Key Service & Support Insights
+
+| **Service Dimension** | **Churn Rate** | **Key Finding & Retention Implication** |
+|---|---:|---|
+| Internet Service (Fiber Optic) | **42.0%** | Fiber optic subscribers have a higher churn rate (42%) than DSL subscribers (19%) and customers without internet service (7%). Investigate service quality and customer satisfaction. |
+| Online Security (No Add-on) | **42.0%** | Customers without Online Security have a churn rate of 42%, compared to 15% among customers with the service. Explore opportunities to improve service adoption. |
+| Tech Support (No Add-on) | **42.0%** | Customers without Tech Support have a churn rate of 42%, compared to 15% among subscribers with support. Improve support accessibility and customer experience. |
+| Phone Service (Yes) | **27.0%** | Phone service shows a relatively small churn difference (27% vs. 25%). Streaming subscriptions also show a moderate difference (30% vs. 34%), suggesting weaker churn associations than internet service and support add-ons. |
+
 
 ### Dashboard Features
 The Excel dashboard included:
@@ -246,13 +272,26 @@ Dashboard Objective: Present customer churn patterns in a clear, accessible form
 ### The Dashboard-Telco Customer Churn (Key Insight)
 <img width="580" height="541" alt="Screenshot 2026-12-01 223800" src="https://github.com/user-attachments/assets/5232e4be-c159-42f9-bed1-f3a78abfeb41" />
 
+## Executive Key Insights Across Dashboards
+
+| **Dashboard Source** | **Primary Churn Driver** | **Key Metric** | **Executive Insight & Retention Action** |
+|---|---|---:|---|
+| Customer Account Dashboard | Short Tenure & Monthly Contracts | **47.4%** | Customers with short tenure (47.4%) and monthly contracts (42.7%) record the highest churn rates. Encourage longer-term contracts through incentives and strengthen customer onboarding within the first 90 days. |
+| Service Dashboard | Fiber Optic & Lack of Additional Services | **41.9%** | Fiber optic customers (41.9%) and customers without Online Security (41.8%) or Tech Support (41.6%) experience higher churn. Investigate service satisfaction and promote relevant add-on services. |
+| Demographics Dashboard | Senior Citizens & Customers Without Partners | **41.7%** | Senior citizens (41.7%), customers without partners (33.0%), and those without dependents (31.3%) record higher churn rates. Consider targeted retention offers for these customer groups. |
+| Monthly Revenue at Risk | Higher Monthly Charges Among Churned Customers | **$138,306** | Churned customers pay an average of $74.00 monthly (paid by the 1,869 Churned Customers), compared to $61.00 for retained customers. This represents $138,306 in monthly recurring revenue at risk. Investigate pricing concerns and develop targeted retention offers. |
+
+
 ### Tools and Technologies
 The following tools were used throughout the project:
 
-- MySQL: Data cleaning, transformation, querying, and analysis
-- SQL: Data manipulation, aggregation, and exploratory analysis
-- Microsoft Excel: Data visualization, PivotTables, PivotCharts, and dashboard development
-- GitHub: Project documentation, version control, and portfolio presentation
+| Tool | Purpose |
+|---|---|
+| MySQL | Data cleaning, transformation, querying, and analysis |
+| MySQL | Data manipulation, aggregation, and exploratory analysis |
+| Microsoft Excel | Data visualization, PivotCharts, and dashboard development |
+| GitHub | Project documentation and portfolio presentation |
+
 
 
 ### Thank you
