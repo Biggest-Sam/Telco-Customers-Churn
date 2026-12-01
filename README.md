@@ -243,7 +243,7 @@ The Excel dashboard included:
 
 Dashboard Objective: Present customer churn patterns in a clear, accessible format to make it easier to identify key trends and communicate findings to business stakeholders.
 
-### The Dashboard (Telco Customer Churn)
+### The Dashboard-Telco Customer Churn (Key Insight)
 <img width="580" height="541" alt="Screenshot 2026-12-01 223800" src="https://github.com/user-attachments/assets/5232e4be-c159-42f9-bed1-f3a78abfeb41" />
 
 ### Tools and Technologies
