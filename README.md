@@ -1,5 +1,8 @@
 # Telco-Customers-Churn
-A MySQL Query data analysis project involving data cleaning, demographic segmentation, service analysis, aggregate functions, and an investigation into customer churn, with Excel for Visualization.
+Recommended GitHub description:
+
+Telco Customer Churn Analysis using SQL for data cleaning, transformation, and analysis, and Microsoft Excel for data visualization and Analytical dashboard development to uncover churn patterns and support customer retention strategies.
+
 <img width="1083" height="453" alt="Telco-Customer-Churn" src="https://github.com/user-attachments/assets/e2a2b44b-d2f8-4a5b-a0e8-480dd1052946" />
 
 ### Introduction
