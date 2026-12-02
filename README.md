@@ -250,6 +250,7 @@ The services section covered:
 - Churn by Streaming TV
 - Churn by Streaming Movies
 <img width="666" height="595" alt="Screenshot 2026-12-01 223509" src="https://github.com/user-attachments/assets/06324592-c97f-4fc8-b112-026972aeef01" />
+
 ##### Key Service & Support Insights
 
 | **Service Dimension** | **Churn Rate** | **Key Finding & Retention Implication** |
